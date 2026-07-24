@@ -11,7 +11,6 @@
 ![XGBoost](https://img.shields.io/badge/XGBoost-Enabled-success)
 ![SHAP](https://img.shields.io/badge/Explainability-SHAP-red)
 ![LIME](https://img.shields.io/badge/Explainability-LIME-yellow)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 **Author:** Raj Rai
 
@@ -555,7 +554,7 @@ Together, SHAP and LIME transform the proposed framework from a black-box classi
 - Achieved consistent cross-validation performance with a mean accuracy of **94.54%** and a standard deviation of only **3.83%**.
 - Integrated SHAP and LIME to provide both global and local explanations, enhancing transparency and interpretability for healthcare-oriented machine learning.
 
-- # Repository Structure
+# Repository Structure
 
 ```
 Parkinson-Disease-Detection/
@@ -563,7 +562,6 @@ Parkinson-Disease-Detection/
 ├── Parkinson_Disease_Detection.ipynb      # Complete implementation
 ├── README.md                              # Project documentation
 ├── requirements.txt                       # Python dependencies
-├── LICENSE                                # MIT License
 │
 ├── data/
 │   └── parkinsons.csv                     # Voice dataset
@@ -749,12 +747,6 @@ Indian Institute of Information Technology (IIIT), Bhopal
 
 - GitHub: https://github.com/rajrais2004
 - LinkedIn: https://www.linkedin.com/in/raj-rai-33a3b9287/
-
----
-
-# License
-
-This project is licensed under the MIT License.
 
 ---
 
